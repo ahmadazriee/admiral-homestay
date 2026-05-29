@@ -1,0 +1,11 @@
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\bin\Debug\Labtest 1 - Admiral Homestay - D032410347.exe.config
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\bin\Debug\Labtest 1 - Admiral Homestay - D032410347.exe
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\bin\Debug\Labtest 1 - Admiral Homestay - D032410347.pdb
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest 1 - Admiral Homestay - D032410347.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest_1___Admiral_Homestay___D032410347.AdmiralHomestay.resources
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest_1___Admiral_Homestay___D032410347.Form1.resources
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest_1___Admiral_Homestay___D032410347.Properties.Resources.resources
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest 1 - Admiral Homestay - D032410347.csproj.GenerateResource.cache
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest 1 - Admiral Homestay - D032410347.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest 1 - Admiral Homestay - D032410347.exe
+C:\Users\Dell\source\repos\Labtest 1 - Admiral Homestay - D032410347\Labtest 1 - Admiral Homestay - D032410347\obj\Debug\Labtest 1 - Admiral Homestay - D032410347.pdb
